@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A352833QRC.com.mataselam.mataselam"],
+        "components": [
+          { "/": "/species/*", "comment": "Shared species cards" },
+          { "/": "/sessions/*", "comment": "Shared dive postcards" }
+        ]
+      }
+    ]
+  }
+}
